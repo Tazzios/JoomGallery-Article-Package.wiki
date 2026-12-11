@@ -18,4 +18,6 @@ Download `pkg_joomgalleryarticle-<version>.zip` from the releases and install it
 English, Dutch, German, French, Italian, Polish, Swedish and Persian.
 
 ## History
-The editor button started as JoomBu, the content plugin is a reimplementation of JoomPlu for Joomla 4 and later, based on [mastervanleeuwen/JoomGalleryPlugin](https://github.com/mastervanleeuwen/JoomGalleryPlugin).
+- **Editor button:** started in 2015 as JoomBu, a button of the JoomGallery team (Patrick Alt, Chraneco) for Joomla 3 and JoomGallery 3. It was rewritten for Joomla 5 and 6 and JoomGallery 4, and is now called JoomGallery.
+- **Content plugin:** a reimplementation of [JoomPlu](https://github.com/JoomGalleryfriends/JoomPlu) for Joomla 4 and later, based on [mastervanleeuwen/JoomGalleryPlugin](https://github.com/mastervanleeuwen/JoomGalleryPlugin).
+- **Media form field:** started in 2016 as a plugin of the JoomGallery team (Patrick Alt, Chraneco, Erftralle) for Joomla 3 and JoomGallery 3. It was rewritten for Joomla 5 and 6 and JoomGallery 4.
