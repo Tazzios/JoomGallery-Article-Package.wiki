@@ -9,6 +9,10 @@ Replaces tags in articles and other content with an image or a gallery of a cate
 
 The first tag shows one image, the second a gallery of a category. The number after the colon is the id of the image or the category. Options come after the id, separated by spaces or by the pipe symbol `|` (both work and can be mixed): `{joomgallery:1 type=thumbnail|align=right|caption}`.
 
+A category tag in an article shows as a gallery:
+
+![A category tag shown as a gallery](https://raw.githubusercontent.com/Tazzios/JoomGallery-Article-Package/main/documentation/content-plugin-result.jpg)
+
 ## Image options
 
 | Option | Values | Description |
