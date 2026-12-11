@@ -20,11 +20,10 @@ With the JoomGallery Article Package I want to bring that back for JoomGallery4 
 
 It has one version number and one update server, installs in one go, and enables the plugins for you.
 
-## Requirements
-JoomGallery 4, Joomla 5 or 6 and PHP 8.1 or newer.
-
 ## Install
 Download `pkg_joomgalleryarticle-<version>.zip` from the releases and install it via System, Install, Extensions. The package enables the three plugins. Updates come through Joomla's update list.
+
+Requirements: JoomGallery 4, Joomla 5 or 6 and PHP 8.1 or newer.
 
 ## Languages
 English, Dutch, German, French, Italian, Polish, Swedish and Persian.
