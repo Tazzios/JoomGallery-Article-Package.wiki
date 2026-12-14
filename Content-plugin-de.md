@@ -7,7 +7,7 @@ Ersetzt Tags in Beiträgen und anderen Inhalten durch ein Bild oder eine Galerie
 {joomgallerycat:1 limit=12}
 ```
 
-Der erste Tag zeigt ein Bild, der zweite eine Galerie einer Kategorie. Die Zahl nach dem Doppelpunkt ist die ID des Bildes bzw. der Kategorie. Optionen stehen nach der ID, getrennt durch Leerzeichen oder das Pipe-Zeichen `|` (beides funktioniert und kann gemischt werden): `{joomgallery:1 type=thumbnail|align=right|caption}`.
+Der erste Tag zeigt ein Bild, der zweite eine Galerie einer Kategorie. Die Zahl nach dem Doppelpunkt ist die ID des Bildes bzw. der Kategorie. Optionen stehen nach der ID, getrennt durch Leerzeichen: `{joomgallery:1 type=thumbnail align=right caption}`.
 
 Ein Kategorie-Tag in einem Beitrag wird als Galerie angezeigt:
 
@@ -23,6 +23,7 @@ Ein Kategorie-Tag in einem Beitrag wird als Galerie angezeigt:
 | `linked` | `0`, `1` | Mit `1` (Standard) verlinkt das Bild auf die JoomGallery-Bildseite. `nolink` wirkt wie `linked=0`. |
 | `width`, `height` | | Größe auf der Seite. Eine Zahl sind Pixel; `px`, `%`, `em`, `rem`, `vw` und `vh` funktionieren auch. Mit beiden wird das Bild passend zugeschnitten. `type` bestimmt weiterhin, welche Datei geladen wird. |
 | `caption` | kein Wert | Zeigt den Titel des Bildes darunter an. |
+| `class` | CSS-Klassen | Zusätzliche CSS-Klassen am Bild, zum Beispiel `class=border,shadow`. Mehrere Klassen mit Komma trennen, weil Leerzeichen die Optionen trennen. Nur Buchstaben, Ziffern, Bindestriche und Unterstriche bleiben erhalten. |
 
 ## Kategorieoptionen
 
