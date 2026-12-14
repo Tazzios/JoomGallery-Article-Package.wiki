@@ -1,3 +1,5 @@
+**English**
+
 - [[Home]]
 - [[Editor button]]
 - [[Content plugin]]
@@ -6,4 +8,12 @@
   - [[Link conversion]]
   - [[Unpublish unused images]]
 
-- [[Deutsch|Home-de]]
+**Deutsch**
+
+- [[Startseite|Home-de]]
+- [[Editor-Button|Editor-button-de]]
+- [[Inhalts-Plugin|Content-plugin-de]]
+- [[Medienfeld|Media-form-field-de]]
+- [[Geplante Aufgaben|Scheduled-tasks-de]]
+  - [[Link-Konvertierung|Link-conversion-de]]
+  - [[Unbenutzte Bilder depublizieren|Unpublish-unused-images-de]]
