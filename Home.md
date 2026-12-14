@@ -7,7 +7,7 @@ One Joomla package for using [JoomGallery](https://www.joomgalleryfriends.net/) 
 - [[Media form field]]: a "Choose from JoomGallery" button for the Intro Image and Full Article Image of an article
 - [[Scheduled tasks]]: tasks for the Joomla scheduler: [[Link conversion]] and [[Unpublish unused images]]
 
-[Download](https://github.com/Tazzios/JoomGallery-Article-Package/releases) · [Changelog](https://github.com/Tazzios/JoomGallery-Article-Package/blob/main/changelog.md)
+[Download](https://github.com/Tazzios/JoomGallery-Article-Package/releases) · [Changelog](https://github.com/Tazzios/JoomGallery-Article-Package/blob/main/changelog.md)  · [Deutsch](Home-de)
 
 ## Why this package
 
