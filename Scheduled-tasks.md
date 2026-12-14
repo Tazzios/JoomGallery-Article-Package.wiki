@@ -1,16 +1,12 @@
-The package contains a task plugin for the Joomla scheduler (System, Scheduled Tasks, New). It adds two tasks. Both are created with the execution rule **Manual**, so they never run on their own.
+# Scheduled tasks
 
-## JoomGallery - Link conversion
-Converts the way articles and modules refer to JoomGallery images:
+The package contains a task plugin for the Joomla scheduler. It adds two tasks to System, Scheduled Tasks, New:
 
-- **Path to JoomGallery ID**: file paths and URLs become the image ID (a tag `{joomgallery:ID}` or a URL with the ID). Image and media fields such as the Intro Image always get the same value as the *Choose from JoomGallery* button of the [[Media form field]]. A hyperlink to an image file can go to the JoomGallery page of the photo, directly to the photo, or stay as it is.
-- **JoomGallery ID to path**: tags and ID URLs become file paths again. Hyperlinks can stay, be removed or link directly to the photo.
-- **JoomGallery 3 to JoomGallery 4**: JoomGallery 3 tags and URLs become their JoomGallery 4 form.
+- [[Link conversion]]: changes the path of an image to a JoomGallery ID, the other way round, or JoomGallery 3 tags and URLs to JoomGallery 4
+- [[Unpublish unused images]]: scans the database for uses of images and unpublishes the unused ones
 
-## JoomGallery - Unpublish unused images
-Unpublishes images that are not used in your content. You can choose categories (optionally with subcategories) and a minimum age in days.
+Both tasks have a **Write to database** switch (off by default, last field, with a warning), write a report with the SQL to make every change and the SQL to undo it, and start with the execution rule *Manual*, so they never run on their own.
 
-## Safe to try
-With **Write to database** off (the default) nothing is changed. The task writes a CSV report with each change, the SQL to make it and the SQL to undo it, and an HTML summary. Read the report first, then switch **Write to database** on.
+The plugin is installed and enabled with the package. It needs JoomGallery 4, Joomla 5 or 6 and PHP 8.1 or newer, and is available in English, Dutch and German.
 
-More details and the FAQ: https://github.com/Tazzios/Joomgallery-task-package/wiki
+Safe order of work: run the task with *Write to database* off and read the report, run it with the switch on (the CSV is saved first), then check a few pages.

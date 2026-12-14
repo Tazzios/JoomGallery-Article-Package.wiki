@@ -1,10 +1,11 @@
 # JoomGallery Article Package
 
-One Joomla package for using [JoomGallery](https://www.joomgalleryfriends.net/) 4 images in articles. It contains three plugins:
+One Joomla package for using [JoomGallery](https://www.joomgalleryfriends.net/) 4 images in articles. It contains four plugins:
 
 - [[Editor button]]: a button in the editor to insert images and categories from JoomGallery
 - [[Content plugin]]: shows the inserted images and categories in your articles, with the tags `{joomgallery}` and `{joomgallerycat}`
 - [[Media form field]]: a "Choose from JoomGallery" button for the Intro Image and Full Article Image of an article
+- [[Scheduled tasks]]: tasks for the Joomla scheduler: [[Link conversion]] and [[Unpublish unused images]]
 
 [Download](https://github.com/Tazzios/JoomGallery-Article-Package/releases) · [Changelog](https://github.com/Tazzios/JoomGallery-Article-Package/blob/main/changelog.md)
 
@@ -21,7 +22,7 @@ With the JoomGallery Article Package I want to bring that back for JoomGallery4 
 It has one version number and one update server, installs in one go, and enables the plugins for you.
 
 ## Install
-Download `pkg_joomgalleryarticle-<version>.zip` from the releases and install it via System, Install, Extensions. The package enables the three plugins. Updates come through Joomla's update list.
+Download `pkg_joomgalleryarticle-<version>.zip` from the releases and install it via System, Install, Extensions. The package enables the plugins. Updates come through Joomla's update list.
 
 Requirements: JoomGallery 4, Joomla 5 or 6 and PHP 8.1 or newer.
 
